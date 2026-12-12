@@ -37,7 +37,7 @@
         "guzzlehttp/psr7": "^2.7.0",
         "michelf/php-markdown": "^1.9",
         "robthree/twofactorauth": "^1.6",
-        "nesbot/carbon": "^2.62",
+        "nesbot/carbon": "^3.15",
         "zbateson/mail-mime-parser": "^3.0.2",
         "phpoffice/phpspreadsheet": "^1.16",
         "doctrine/dbal": "^3.5.3",
